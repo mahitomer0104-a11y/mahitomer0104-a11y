@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Mahi Tomer 👋
 
-<!--
-**mahitomer0104-a11y/mahitomer0104-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Power BI
 
-Here are some ideas to get you started:
+I am an M.Sc. Mathematics postgraduate interested in Data Analytics, Data Visualization, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- SQL
+- Power BI
+- Microsoft Excel
+- Statistics
+- Machine Learning
+
+### 📊 My Projects
+
+**1. House Price Prediction**
+- Built a Linear Regression model using 5,000+ housing records.
+- Achieved an R² score of 0.9177.
+- [View Project](https://github.com/mahitomer0104-a11y/House-Price-Prediction)
+
+**2. Supermarket Sales Analysis**
+- Analyzed 1,000+ sales transactions.
+- Created business KPIs and visualizations.
+- [View Project](https://github.com/mahitomer0104-a11y/Sales-Data-Analysis-)
+
+### 🎓 Education
+- M.Sc. Mathematics – Banasthali Vidyapith (83%)
+- B.Sc. Mathematics – Banasthali Vidyapith (82.4%)
+
+### 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/mahi-tomer-132bb1410
+- GitHub: https://github.com/mahitomer0104-a11y
